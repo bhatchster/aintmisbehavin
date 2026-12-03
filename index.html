@@ -142,6 +142,21 @@
       section { padding: 3.5rem 1.1rem; }
       .row { grid-template-columns: 1fr; }
     }
+    /* ---------- Pastel background loop ---------- */
+    body {
+      background-color: #ffffff;
+      animation: pastel 18s ease-in-out infinite;
+    }
+    @keyframes pastel {
+      0%, 100% { background-color: #ffffff; } /* white */
+      25%      { background-color: #dcefff; } /* light blue */
+      50%      { background-color: #e2f6dc; } /* light green */
+      75%      { background-color: #ffe8d1; } /* light orange */
+    }
+    /* turn the motion off for visitors who ask for less motion */
+    @media (prefers-reduced-motion: reduce) {
+      body { animation: none; }
+    }
   </style>
 </head>
 <body>
